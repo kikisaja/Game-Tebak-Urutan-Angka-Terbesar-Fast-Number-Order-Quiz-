@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Number Order Quiz ⚡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 169</span>
+            <h1>⚡ FAST NUMBER ORDER</h1>
+            <p>Klik 4 angka berikut dari urutan <strong>terkecil ke terbesar</strong> secepat kilat!</p>
+        </header>
+
+        <!-- Info Waktu & Skor -->
+        <div class="score-board">
+            <div class="score-item">
+                <span>Waktu:</span>
+                <strong id="val-timer">0.0s</strong>
+            </div>
+            <div class="score-item">
+                <span>Rekor Tercepat:</span>
+                <strong id="val-best">-</strong>
+            </div>
+        </div>
+
+        <!-- Arena Kotak Angka Acak -->
+        <div class="numbers-grid" id="numbers-grid">
+            <!-- Tombol angka dirender dinamis via JavaScript -->
+        </div>
+
+        <!-- Status & Tombol Mulai / Main Lagi -->
+        <footer class="footer-status">
+            <span id="game-status" class="status-text">Tekan mulai untuk menguji kecepatanmu!</span>
+            <button type="button" id="btn-action" class="btn-action">▶️ MULAI</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
